@@ -1,0 +1,8 @@
+.env
+.venv/
+sessions.json
+store/uploads/
+.skills/
+uploads/
+*.log
+__pycache__/

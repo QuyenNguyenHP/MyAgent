@@ -1,0 +1,14 @@
+# SKILL – mỗi dòng một tên skill mà bot được phép dùng. Dòng bắt đầu bằng # là ghi chú.
+# Bot tìm skill trong profile/skills/<tên>/ trước, rồi tới ~/.claude/skills/<tên>/.
+# Sửa xong gõ /reload trong chat (hoặc chờ tin nhắn tiếp theo).
+#
+# Lưu ý: bot KHÔNG có quyền chạy lệnh (Bash) và chỉ đọc/ghi được thư mục store,
+# nên skill cần chạy script (ví dụ tạo PDF bằng Python) sẽ không chạy được.
+# Skill dạng hướng dẫn / kiến thức / mẫu văn bản thì dùng tốt.
+#
+# Ví dụ:
+# dqtech-style
+# 6de18
+
+6de18
+dqtech-style

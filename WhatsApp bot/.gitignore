@@ -1,0 +1,9 @@
+.env
+node_modules/
+auth/
+sessions.json
+uploads/
+qr.png
+*.log
+store/uploads/
+.skills/
